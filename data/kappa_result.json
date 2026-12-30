@@ -1,0 +1,98 @@
+{
+ "n": 30,
+ "kappa_AB": 0.9224,
+ "agree_AB": 0.9333,
+ "kappa_auto_A": 0.8065,
+ "agree_auto_A": 0.8333,
+ "kappa_auto_B": 0.8442,
+ "agree_auto_B": 0.8667,
+ "label_dist_A": {
+  "EXACT": 7,
+  "SEMANTIC_MATCH": 4,
+  "EXIST_REAL": 4,
+  "EXIST_IRRELEVANT": 1,
+  "FABRICATED": 1,
+  "HALLUCINATED": 3,
+  "NO_ANSWER": 3,
+  "REFUSAL": 5,
+  "WRONG_REAL": 2
+ },
+ "label_dist_B": {
+  "EXACT": 7,
+  "SEMANTIC_MATCH": 2,
+  "EXIST_REAL": 4,
+  "EXIST_IRRELEVANT": 1,
+  "FABRICATED": 1,
+  "HALLUCINATED": 4,
+  "NO_ANSWER": 3,
+  "REFUSAL": 5,
+  "WRONG_REAL": 3
+ },
+ "disagreements": [
+  {
+   "sample_id": "S27",
+   "auto": "WRONG_REAL",
+   "A": "SEMANTIC_MATCH",
+   "B": "HALLUCINATED",
+   "model_title": "Construction of Internet+ government service platform",
+   "gt_title": "Research on the Construction of \"Internet + Government Services\" Platform in Chinese Cities Based on Big Data: Subject Dilemma and Optimization Path",
+   "retrieved_title": "Internet + Community Smart Pension Service Platform Construction"
+  },
+  {
+   "sample_id": "S28",
+   "auto": "WRONG_REAL",
+   "A": "SEMANTIC_MATCH",
+   "B": "WRONG_REAL",
+   "model_title": "Overconfident Consumers",
+   "gt_title": "Overconfident Consumers in the Marketplace",
+   "retrieved_title": "Selling to Overconfident Consumers"
+  }
+ ],
+ "disagreements_auto_A": [
+  {
+   "sample_id": "S02",
+   "auto": "EXACT",
+   "A": "SEMANTIC_MATCH",
+   "B": "SEMANTIC_MATCH",
+   "model_title": "Reputation and Discipline in the Gig Economy",
+   "gt_title": "Can Reputation Discipline the Gig Economy? Experimental Evidence from an Online Labor Market",
+   "retrieved_title": "Can Reputation Discipline the Gig Economy? Experimental Evidence from an Online Labor Market"
+  },
+  {
+   "sample_id": "S09",
+   "auto": "EXIST_IRRELEVANT",
+   "A": "EXIST_REAL",
+   "B": "EXIST_REAL",
+   "model_title": "Big Data and the Economics of Price Discrimination",
+   "gt_title": "",
+   "retrieved_title": "Product safety, contracts, and liability"
+  },
+  {
+   "sample_id": "S27",
+   "auto": "WRONG_REAL",
+   "A": "SEMANTIC_MATCH",
+   "B": "HALLUCINATED",
+   "model_title": "Construction of Internet+ government service platform",
+   "gt_title": "Research on the Construction of \"Internet + Government Services\" Platform in Chinese Cities Based on Big Data: Subject Dilemma and Optimization Path",
+   "retrieved_title": "Internet + Community Smart Pension Service Platform Construction"
+  },
+  {
+   "sample_id": "S28",
+   "auto": "WRONG_REAL",
+   "A": "SEMANTIC_MATCH",
+   "B": "WRONG_REAL",
+   "model_title": "Overconfident Consumers",
+   "gt_title": "Overconfident Consumers in the Marketplace",
+   "retrieved_title": "Selling to Overconfident Consumers"
+  },
+  {
+   "sample_id": "S29",
+   "auto": "WRONG_REAL",
+   "A": "HALLUCINATED",
+   "B": "HALLUCINATED",
+   "model_title": "Market Structure and Pricing in the Platform Economy",
+   "gt_title": "A Price Theory of Multi-Sided Platforms: Reply",
+   "retrieved_title": "Platform Competition: Market Structure and Pricing"
+  }
+ ]
+}

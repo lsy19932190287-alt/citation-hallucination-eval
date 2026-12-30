@@ -1,0 +1,11 @@
+.env
+*.key
+__pycache__/
+*.pyc
+.pytest_cache/
+data/http_cache/
+data/raw_responses*.jsonl
+data/payment_*.json
+data/pay_qr*.png
+.DS_Store
+Thumbs.db

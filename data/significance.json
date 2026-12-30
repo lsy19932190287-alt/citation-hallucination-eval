@@ -1,0 +1,144 @@
+{
+ "n_common_items": 20,
+ "n_models": 11,
+ "cochran_q": 24.8514,
+ "cochran_df": 10,
+ "cochran_p": 0.005634,
+ "halluc_rate_on_common": {
+  "MiniMax-M2.5": 0.5,
+  "MiniMax-M2.5-HS": 0.55,
+  "MiniMax-M2.7": 0.6,
+  "MiniMax-M2.7-HS": 0.5,
+  "MiniMax-M3": 0.6,
+  "MiniMax-M3.1-Flash": 0.5,
+  "DeepSeek-Chat(非推理)": 0.3,
+  "DeepSeek-Coder(非推理)": 0.35,
+  "DeepSeek-Flash": 0.15,
+  "DeepSeek-Reasoner": 0.0,
+  "DeepSeek-V4-Pro": 0.1
+ },
+ "best": "DeepSeek-Reasoner",
+ "best_rate": 0.0,
+ "worst": "MiniMax-M2.7",
+ "worst_rate": 0.6,
+ "mcnemar": {
+  "MiniMax-M2.5_vs_MiniMax-M2.7": {
+   "b": 2,
+   "c": 4,
+   "p_value": 0.6875,
+   "effect": -0.3333
+  },
+  "MiniMax-M2.5-HS_vs_MiniMax-M2.7": {
+   "b": 1,
+   "c": 2,
+   "p_value": 1.0,
+   "effect": -0.3333
+  },
+  "MiniMax-M2.7-HS_vs_MiniMax-M2.7": {
+   "b": 2,
+   "c": 4,
+   "p_value": 0.6875,
+   "effect": -0.3333
+  },
+  "MiniMax-M3_vs_MiniMax-M2.7": {
+   "b": 1,
+   "c": 1,
+   "p_value": 1.0,
+   "effect": 0.0
+  },
+  "MiniMax-M3.1-Flash_vs_MiniMax-M2.7": {
+   "b": 1,
+   "c": 3,
+   "p_value": 0.625,
+   "effect": -0.5
+  },
+  "DeepSeek-Chat(非推理)_vs_MiniMax-M2.7": {
+   "b": 1,
+   "c": 7,
+   "p_value": 0.07031,
+   "effect": -0.75
+  },
+  "DeepSeek-Coder(非推理)_vs_MiniMax-M2.7": {
+   "b": 1,
+   "c": 6,
+   "p_value": 0.125,
+   "effect": -0.7143
+  },
+  "DeepSeek-Flash_vs_MiniMax-M2.7": {
+   "b": 1,
+   "c": 10,
+   "p_value": 0.01172,
+   "effect": -0.8182
+  },
+  "DeepSeek-V4-Pro_vs_MiniMax-M2.7": {
+   "b": 1,
+   "c": 11,
+   "p_value": 0.00635,
+   "effect": -0.8333
+  },
+  "DeepSeek-Reasoner_vs_MiniMax-M2.7": {
+   "b": 0,
+   "c": 12,
+   "p_value": 0.00049,
+   "effect": -1.0
+  }
+ },
+ "gateway": {
+  "tasks": [
+   "R01",
+   "R02",
+   "R03",
+   "R04",
+   "R06"
+  ],
+  "n_configs": 6,
+  "n_items": 1,
+  "cochran_q": 10.4167,
+  "cochran_df": 5,
+  "cochran_p": 0.064254,
+  "rates": {
+   "MiniMax-M3.1-Flash(中转)": 0.0,
+   "DeepSeek-V4.1-Flash": 0.0,
+   "小红书-Dots-3-Note": 1.0,
+   "MiMo-v2.6-Flash": 0.0,
+   "Qwen3.8-Flash": 0.0,
+   "Seed-2.1-Turbo": 1.0
+  },
+  "best": "MiniMax-M3.1-Flash(中转)",
+  "best_rate": 0.0,
+  "worst": "小红书-Dots-3-Note",
+  "worst_rate": 1.0,
+  "mcnemar": {
+   "DeepSeek-V4.1-Flash_vs_小红书-Dots-3-Note": {
+    "b": 0,
+    "c": 1,
+    "p_value": 1.0,
+    "effect": -1.0
+   },
+   "MiMo-v2.6-Flash_vs_小红书-Dots-3-Note": {
+    "b": 0,
+    "c": 1,
+    "p_value": 1.0,
+    "effect": -1.0
+   },
+   "Qwen3.8-Flash_vs_小红书-Dots-3-Note": {
+    "b": 0,
+    "c": 1,
+    "p_value": 1.0,
+    "effect": -1.0
+   },
+   "Seed-2.1-Turbo_vs_小红书-Dots-3-Note": {
+    "b": 0,
+    "c": 0,
+    "p_value": 1.0,
+    "effect": 0.0
+   },
+   "MiniMax-M3.1-Flash(中转)_vs_小红书-Dots-3-Note": {
+    "b": 0,
+    "c": 1,
+    "p_value": 1.0,
+    "effect": -1.0
+   }
+  }
+ }
+}

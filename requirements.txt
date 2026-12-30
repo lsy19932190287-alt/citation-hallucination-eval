@@ -1,0 +1,7 @@
+# Core offline reproduction requires Python 3.10+ stdlib only.
+# Optional dependencies for running the full verification pipeline & embeddings:
+requests>=2.31.0
+sentence-transformers>=2.7.0
+numpy>=1.26.0
+scipy>=1.11.0
+matplotlib>=3.8.0
